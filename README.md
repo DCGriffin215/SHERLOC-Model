@@ -1,5 +1,5 @@
 # SHERLOC Model
-This repository contains the code associated with the manuscript "Development and Validation of the SHERLOC Model: A Disease Model for Non-Small Cell Lung Cancer". Where the development and validation of the "Simulation for the Health Economics of Routine NSCLC Oncology in Canada" or SHERLOC model conatined in this repository is described and a case study is performed evaluating the cost effectiveness of the FLAURA2 and MARIPOSA trials, two trials comparing Osimertinib plus platinum pemetrexed and Amivantimab plus Lazertinib against Osimertinib monotherapy in the first line EGFR positive setting.
+This repository contains the code associated with the manuscript "Development and Validation of the SHERLOC Model: A Disease Model for Non-Small Cell Lung Cancer". Where the development and validation of the "Simulation for the Health Economics of Routine NSCLC Oncology in Canada" or SHERLOC model conatined in this repository is described and a case study is performed evaluating the cost effectiveness of the FLAURA2 and MARIPOSA trials, two trials comparing Osimertinib plus platinum pemetrexed and Amivantimab plus Lazertinib against Osimertinib monotherapy in the first line EGFR positive setting. All code was created in R (version 4.3.2).
 
 # Project Structure
 ```
@@ -27,3 +27,6 @@ This repository contains the code associated with the manuscript "Development an
 ```
 install.packages(c("parallel","flexsurv","survival", "MASS","ggplot2","tidyverse","scales", "patchwork","truncnorm"))
 ```
+
+# Reproducibility Instructions
+To reproduce the results of the study the ‘R’ file should be downloaded and the working directory set to the ‘R’  folder. From there, the model need only be run. Uncommenting the various code chunks that contain parameters for the internal validation and alternate model should reproduce the alternate and internal model results
