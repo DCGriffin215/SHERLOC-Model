@@ -1,5 +1,8 @@
 # SHERLOC Model
-This repository contains the code associated with the manuscript "Development and Validation of the SHERLOC Model: A Disease Model for Non-Small Cell Lung Cancer". Where the development and validation of the "Simulation for the Health Economics of Routine NSCLC Oncology in Canada" or SHERLOC model conatined in this repository is described and a case study is performed evaluating the cost effectiveness of the FLAURA2 and MARIPOSA trials, two trials comparing Osimertinib plus platinum pemetrexed and Amivantimab plus Lazertinib against Osimertinib monotherapy in the first line EGFR positive setting. All code was created in R (version 4.3.2).
+This repository contains the code associated with the manuscript "Development and Validation of the SHERLOC Model (doi: 10.64898/2026.11.27.26369000): A Disease Model for Non-Small Cell Lung Cancer". Where the development and validation of the "Simulation for the Health Economics of Routine NSCLC Oncology in Canada" or SHERLOC model contained in this repository is described and a case study is performed evaluating the cost effectiveness of the FLAURA2 and MARIPOSA trials, two trials comparing Osimertinib plus platinum pemetrexed and Amivantimab plus Lazertinib against Osimertinib monotherapy in the first line EGFR positive setting. All code was created in R (version 4.3.2).
+
+The article is available as a pre-print on medRxiv (to be updated upon publication in a peer reviewed journal), please cite as:
+Griffin, D. C., Shamsi, S. I. A., Gibson, A. AW., Dean, M. L., Navani, V., Cheung, W. Y., Tremblay, A., & Spackman, E. (2026). Development and Validation of the SHERLOC Model: A Disease Model for Non-Small Cell Lung Cancer. medRxiv. https://doi.org/10.64898/2026.11.27.26369000
 
 # Project Structure
 ```
